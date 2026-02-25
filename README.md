@@ -1,2 +1,4 @@
 # DSA-practice
-Data Structures &amp; Algorithms practice (DP, Backtracking, Recursion, Trees, Graphs, etc.)
+DSA-Practice is a structured collection of Data Structures and Algorithms implementations built as part of my focused learning journey. This repository contains topic-wise implementations covering arrays, strings, linked lists, stacks, queues, trees, graphs, recursion, dynamic programming, and more. Each folder represents deliberate practice aimed at strengthening fundamentals and understanding core problem-solving patterns.
+
+The goal of this repository is to build strong algorithmic intuition, improve code clarity, and develop efficient thinking for technical interviews and competitive programming. All implementations are written with emphasis on logic, edge cases, and time-space complexity awareness, serving as a long-term reference and growth tracker for my DSA preparation.
